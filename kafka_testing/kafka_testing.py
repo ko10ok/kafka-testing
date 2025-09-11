@@ -51,7 +51,7 @@ class KafkaTesting:
         """
         ...
 
-    def wait_for(self, count: int = 1, timeout: Optional[float] = None, period: Optional[float] = None) -> int:
+    async def wait_for(self, count: int = 1, timeout: Optional[float] = None, period: Optional[float] = None) -> int:
         ...
 
     async def deliver_one(self,
